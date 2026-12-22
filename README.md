@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 109 | 18 |
+| 110 | 18 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (3)
+- [Uncategorized](#uncategorized) (4)
 - [binary search](#binary-search) (1)
 - [brute force](#brute-force) (18)
 - [constructive algorithms](#constructive-algorithms) (14)
@@ -46,6 +46,7 @@
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/ashish-m-proj/Codeforces-sols/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/ashish-m-proj/Codeforces-sols/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.cpp) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/ashish-m-proj/Codeforces-sols/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
+| 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/ashish-m-proj/Codeforces-sols/blob/HEAD/2304/D%20-%20Ooowl/solution.cpp) |
 
 ### binary search
 
