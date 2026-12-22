@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 107 | 18 |
+| 108 | 18 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (1)
+- [Uncategorized](#uncategorized) (2)
 - [binary search](#binary-search) (1)
 - [brute force](#brute-force) (18)
 - [constructive algorithms](#constructive-algorithms) (14)
@@ -44,6 +44,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/ashish-m-proj/Codeforces-sols/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
+| 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/ashish-m-proj/Codeforces-sols/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.cpp) |
 
 ### binary search
 
